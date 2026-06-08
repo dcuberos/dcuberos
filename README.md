@@ -1,13 +1,14 @@
 ### About me
 
-Recently finished my BSc in Data Science. I enjoy building end-to-end systems that combine classical ML with modern NLP techniques,
+Recently finished my BSc in Data Science.
+I enjoy building end-to-end systems that combine classical ML with modern NLP techniques,
 from hybrid retrieval pipelines to agent-based simulations.
 
 ---
 
 ### Featured Project
 
-**[3strada](https://github.com/Dacni/3strada)**
+## [3strada](https://github.com/dcuberos/3strada-legal-assistant)
 RAG-based intelligent assistant for the Portuguese Highway Code.
 Hybrid retrieval with BM25 + semantic search, Reciprocal Rank Fusion, ChromaDB, and local LLM inference via Ollama.
 
@@ -16,11 +17,11 @@ Hybrid retrieval with BM25 + semantic search, Reciprocal Rank Fusion, ChromaDB, 
 ### Areas of Interest
 
 - Machine Learning & Deep Learning
-- Natural Language Processing (NLP)
+- Natural Language Processing & RAG
 - Time Series Analysis & Forecasting
+- Simulation & Modelling
 - Data Visualization & Analytics
-- Data Engineering
-
+  
 ---
 
 ### Environments and Tools
@@ -56,4 +57,4 @@ Hybrid retrieval with BM25 + semantic search, Reciprocal Rank Fusion, ChromaDB, 
 
 ### Education
 
-**BSc Applied Data Science** · Universidade Católica Portuguesa, Braga · 2026
+**BSc Data Science** · Universidade Católica Portuguesa, Braga · 2026
